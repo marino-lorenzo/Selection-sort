@@ -5,7 +5,7 @@ Console.WriteLine("Array non ordinato:");
 for (int i = 0; i < v.Length; i++)
 {
     v[i] = Random.Shared.Next(1, 101);
-    Console.WriteLine(v[i]);
+    Console.Write(v[i] + " ");
 }
 
 for (int i = 0; i < v.Length - 1; i++)
@@ -25,10 +25,10 @@ for (int i = 0; i < v.Length - 1; i++)
     v[i] = min;
 }
 
-Console.WriteLine("Array ordinato:");
+Console.WriteLine("\nArray ordinato:");
 for (int i = 0; i < v.Length; i++)
 {
-    Console.WriteLine(v[i]);
+    Console.Write(v[i] + " ");
 }
 
 
